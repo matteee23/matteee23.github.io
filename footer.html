@@ -1,7 +1,9 @@
 <footer class="footer">
     <p>© <span id="current-year"></span> Matteo Atzeni</p> 
-    <br>
-    <p>All right reserved.</p>
+
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
 
     <div class="footer-links">
 
@@ -49,8 +51,3 @@
 
     </div>
 </footer>
-
-<script>
-  document.getElementById("current-year").textContent =
-    new Date().getFullYear();
-</script>
