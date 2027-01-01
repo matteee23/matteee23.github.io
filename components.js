@@ -17,11 +17,19 @@ async function loadComponent(elementId, filePath) {
     }
 }
 
+
 async function loadLayout() {
     await Promise.all([
         loadComponent("site-header", "header.html"),
         loadComponent("site-footer", "footer.html")
     ]);
+
+    // Aggiornamento automatico dell'anno copyright
+    const yearElement = document.getElementById("current-year");
+
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
 
     const currentPage =
         window.location.pathname.split("/").pop() || "index.html";
