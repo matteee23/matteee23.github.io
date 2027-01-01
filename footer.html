@@ -1,5 +1,7 @@
 <footer class="footer">
-    <p>© 2026 Matteo Atzeni</p>
+    <p>© <span id="current-year"></span> Matteo Atzeni</p> 
+    <br>
+    <p>All right reserved.</p>
 
     <div class="footer-links">
 
@@ -47,3 +49,8 @@
 
     </div>
 </footer>
+
+<script>
+  document.getElementById("current-year").textContent =
+    new Date().getFullYear();
+</script>
